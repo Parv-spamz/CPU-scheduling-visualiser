@@ -1,4 +1,4 @@
-// Run all four algorithms on one workload and pick a winner (brief §5.4; PLAN §3.1).
+// Run all four algorithms on one workload and pick a winner.
 import { runSimulation } from './simulate';
 import { validateWorkload } from './validate';
 import { ALGORITHM_LABEL, ALGORITHMS } from './types';

@@ -1,4 +1,4 @@
-// Input validation with readable, typed errors (brief §5.2a, PLAN WP-A task 1). Never throws.
+// Input validation with readable, typed errors. Never throws.
 import type { Process, Settings, ValidationError, ValidationResult } from './types';
 
 export const MAX_PROCESSES = 12;

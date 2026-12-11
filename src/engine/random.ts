@@ -1,4 +1,4 @@
-// Seeded random workloads (brief §5.5). Deterministic: same seed and size give the same workload.
+// Seeded random workloads. Deterministic: same seed and size give the same workload.
 import { colorForPid } from '../theme/palette';
 import { MAX_PROCESSES } from './validate';
 import type { Process } from './types';

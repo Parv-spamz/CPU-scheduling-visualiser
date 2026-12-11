@@ -1,4 +1,4 @@
-// Ready-made workloads (brief §5.5; PLAN WP-A task 6). The store loads presets[0] at startup.
+// Ready-made workloads. The store loads presets[0] at startup.
 import { colorForPid } from '../theme/palette';
 import type { Process } from './types';
 

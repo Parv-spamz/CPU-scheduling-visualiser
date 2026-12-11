@@ -1,4 +1,4 @@
-// Per-process and overall metrics (brief §2, §5.4; PLAN §3.1). Averages are raw floats.
+// Per-process and overall metrics. Averages are raw floats.
 import type { Process, ProcessResult, RunResult, Segment, Settings, SimEvent } from './types';
 
 export function computeMetrics(

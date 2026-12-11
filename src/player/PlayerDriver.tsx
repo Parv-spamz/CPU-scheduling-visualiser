@@ -94,7 +94,7 @@ export default function PlayerDriver() {
       s.setProgress(tClamped);
     }
 
-    // Auto-follow (brief §8.5). Manual input clears followMode and stops all of this.
+    // Auto-follow. Manual input clears followMode and stops all of this.
     if (!s.followMode) return;
     if (s.playing && s.level === 'L0' && rt.sec >= plan.firstDispatchAt) s.setLevel('L1');
     if (s.playing && s.level === 'L3') s.setLevel(rt.sec >= plan.firstDispatchAt ? 'L1' : 'L0');

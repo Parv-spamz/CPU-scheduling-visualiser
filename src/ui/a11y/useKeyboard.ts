@@ -25,7 +25,7 @@ function ignored(e: KeyboardEvent): boolean {
 }
 
 /**
- * Global shortcuts (brief §8.4): Space play/pause, Left/Right step to the previous/next event,
+ * Global shortcuts: Space play/pause, Left/Right step to the previous/next event,
  * 1-4 pick FCFS / SJF / Priority / Round Robin, [ and ] change speed, D opens the drawer, F toggles follow.
  * Escape and R belong to the camera; I and ? are handled by the insights card and the help sheet.
  */

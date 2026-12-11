@@ -1,4 +1,4 @@
-// The one simulator loop for every algorithm (brief §5.2, §5.2a; PLAN §3.1).
+// The one simulator loop for every algorithm.
 //
 // Events are emitted in chronological order, so the stream is already sorted by (time, EVENT_RANK, seq)
 // and every `queue` snapshot is the true ready queue after that event:

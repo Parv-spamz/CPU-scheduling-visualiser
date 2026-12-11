@@ -1,4 +1,4 @@
-// Public engine API (brief §5.5). Pure TypeScript: no React, DOM, GSAP or Zustand imports.
+// Public engine API. Pure TypeScript: no React, DOM, GSAP or Zustand imports.
 export { simulate } from './simulate';
 export { compareAll } from './compare';
 export { validateWorkload } from './validate';

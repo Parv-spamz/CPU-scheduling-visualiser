@@ -82,7 +82,7 @@ export interface PlanOptions {
   reducedMotion?: boolean;
 }
 
-/** Fraction of one tick that all transfers of a tick must fit into (brief §8.5). */
+/** Fraction of one tick that all transfers of a tick must fit into. */
 const TICK_BUDGET = 0.9;
 const REDUCED_MOVE = 0.15;
 

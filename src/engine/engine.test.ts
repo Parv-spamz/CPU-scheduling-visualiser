@@ -39,7 +39,7 @@ function metric(r: RunResult, key: 'completion' | 'turnaround' | 'waiting' | 're
   return r.perProcess.map((p) => p[key]);
 }
 
-/** Invariants that must hold for every run (brief §12). */
+/** Invariants that must hold for every run. */
 function checkInvariants(ps: Process[], r: RunResult): void {
   const byPid = new Map(ps.map((p) => [p.pid, p]));
   const earliest = Math.min(...ps.map((p) => p.arrival));
@@ -122,7 +122,7 @@ function checkInvariants(ps: Process[], r: RunResult): void {
   expect(q).toEqual([]);
   // The running process is never in the queue during its RUN.
   expect(r.events.filter((e) => e.type === 'RUN' && e.queue.includes(e.pid!))).toEqual([]);
-  // `remaining` and `duration` presence follow PLAN §3.1.
+  // `remaining` and `duration` presence follow the engine types.
   const badFields = r.events.filter((e) => {
     const has = e.remaining !== undefined;
     const needs = e.type === 'DISPATCH' || e.type === 'RUN' || e.type === 'PREEMPT' || e.type === 'COMPLETE';
@@ -182,9 +182,9 @@ describe('golden: sample-result.json', () => {
   });
 });
 
-// ---------- brief §2 worked example ----------
+// ---------- worked example ----------
 
-describe('brief §2 worked example', () => {
+describe('worked example', () => {
   const ps = procs([
     [0, 6],
     [0, 2],

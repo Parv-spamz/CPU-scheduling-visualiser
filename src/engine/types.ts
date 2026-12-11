@@ -1,4 +1,4 @@
-// LOCKED CONTRACT (brief §5.1). Change only through the lead; see PLAN.md §3.
+// Shared types for the scheduling engine (the data contract used by the engine, store and player).
 
 export type AlgorithmId = 'fcfs' | 'sjf' | 'priority' | 'rr';
 
@@ -41,7 +41,7 @@ export type EventType =
   | 'IDLE'
   | 'COMPLETE';
 
-/** Ordering of events that share the same time (brief §5.2a). */
+/** Ordering of events that share the same time. */
 export const EVENT_RANK: Record<EventType, number> = {
   COMPLETE: 0,
   PREEMPT: 1,

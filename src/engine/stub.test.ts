@@ -2,7 +2,7 @@ import { describe, expect, it } from 'vitest';
 import sample from '../data/sample-result.json';
 import type { RunResult } from './types';
 
-// Sanity checks on the hand-made sample (WP-A turns it into a golden test against simulate()).
+// Sanity checks on the hand-made sample (a golden test against simulate() covers the real behaviour).
 describe('sample-result.json', () => {
   const r = sample as RunResult;
   it('segments cover every burst exactly', () => {

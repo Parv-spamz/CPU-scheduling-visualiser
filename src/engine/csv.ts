@@ -1,4 +1,4 @@
-// CSV export of one run (brief §5.5, should-have).
+// CSV export of one run.
 import { ALGORITHM_LABEL } from './types';
 import type { RunResult } from './types';
 

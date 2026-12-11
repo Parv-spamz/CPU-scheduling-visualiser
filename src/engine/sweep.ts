@@ -1,4 +1,4 @@
-// Quantum sweep (brief §13 stretch goal 2): how Round Robin's averages change with the quantum.
+// Quantum sweep: how Round Robin's averages change with the quantum.
 import { runSimulation } from './simulate';
 import { validateWorkload } from './validate';
 import type { Process, Settings, ValidationError } from './types';

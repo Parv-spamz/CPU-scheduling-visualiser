@@ -124,7 +124,6 @@ frame time, and never flips back and forth during playback.
 ```text
 CPU-scheduling-visualiser/
 ├── assets/                  # README banner and screenshots
-├── docs/                    # Original brief and redesign module map
 ├── public/assets/tex/       # CC0 PBR textures for the bedroom
 ├── src/
 │   ├── engine/              # Scheduling algorithms, validation, comparison
@@ -134,7 +133,6 @@ CPU-scheduling-visualiser/
 │   ├── camera/              # Orbit camera rig
 │   ├── ui/                  # 2D overlay controls
 │   └── scene/               # Layout constants and results model
-├── PLAN.md                  # Implementation plan and work packages
 └── package.json
 ```
 

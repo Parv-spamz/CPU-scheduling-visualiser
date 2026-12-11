@@ -1,4 +1,4 @@
-// The 12 process colours (brief §10). Defined once; index by pid.
+// The 12 process colours. Defined once; index by pid.
 export const PROCESS_PALETTE: readonly string[] = [
   '#38e8ff', // cyan
   '#ff5fa2', // pink

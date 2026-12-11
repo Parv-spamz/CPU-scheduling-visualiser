@@ -1,4 +1,4 @@
-// LOCKED CONTRACT: the one Zustand store (PLAN.md §4.3). Add fields only through the lead.
+// The single Zustand store: workload, settings, run results, playback and share links.
 import { create } from 'zustand';
 import { compareAll, presets, randomWorkload, simulate } from '../engine';
 import type { AlgorithmId, CompareResult, Process, RunResult, Settings, ValidationError } from '../engine/types';

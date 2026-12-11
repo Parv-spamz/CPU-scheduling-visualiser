@@ -1,4 +1,4 @@
-// The level state machine (brief §8.2) and gesture gate. Pure: no DOM, no three.js.
+// The level state machine and gesture gate. Pure: no DOM, no three.js.
 import type { Level } from '../scene/layout';
 export type HitId = 'cpu' | 'core' | 'board';
 
@@ -36,7 +36,7 @@ export type Trigger =
 
 export interface Transition { from: Level; trigger: Trigger; to: Level }
 
-/** Brief §8.2 transition table (breadcrumb / wheel moves are handled by deeper/shallower/setLevel). */
+/** Transition table (breadcrumb / wheel moves are handled by deeper/shallower/setLevel). */
 export const TRANSITIONS: readonly Transition[] = [
   { from: 'L0', trigger: 'clickCpu', to: 'L1' },
   { from: 'L0', trigger: 'firstDispatch', to: 'L1' },

@@ -1,4 +1,4 @@
-// Pick rules (brief §5.2a). Every rule except Round Robin is a total order: key, then arrival, then pid.
+// Pick rules. Every rule except Round Robin is a total order: key, then arrival, then pid.
 import type { AlgorithmId, Settings } from './types';
 
 export interface ReadyItem {
